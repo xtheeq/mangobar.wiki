@@ -1,0 +1,23 @@
+## General
+- [[Introduction|Home]]
+- [[Installation|installation]]
+- [[Configuration|configuration]]
+- [[Multi-Monitor Configuration|multi-monitor-configuration]]
+- [[Styling|styling]]
+
+## Modules
+- [[Battery|modules-battery]]
+- [[Brightness|modules-brightness]]
+- [[Clock|modules-clock]]
+- [[CPU|modules-cpu]]
+- [[Custom|modules-custom]]
+- [[Hideclients|modules-hideclients]]
+- [[Keyboard Layout|modules-keyboard-layout]]
+- [[Keymode|modules-keymode]]
+- [[Layout|modules-layout]]
+- [[Memory|modules-memory]]
+- [[Network|modules-network]]
+- [[PulseAudio|modules-pulseaudio]]
+- [[Tags (workspaces)|modules-tags]]
+- [[Tray|modules-tray]]
+- [[Window|modules-window]]
